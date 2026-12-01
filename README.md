@@ -1,6 +1,6 @@
 ## 📁 Projects
 
-###  🛣️ Traffic Speed Prediction in Seoul Using CNNs
+###  🛣️ Deep Learning-Based Short-Term Traffic Speed Prediction
 
 This project investigates short-term traffic speed forecasting by transforming spatio-temporal traffic data into 2D image representations and applying Convolutional Neural Networks (CNNs) to model network-wide future traffic conditions.
 
